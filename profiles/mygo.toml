@@ -1,0 +1,35 @@
+# MyGO!!!!! radio events (迷子集会). Copy this file to make a profile for another show.
+
+# Fed to the speech recogniser: names it should expect. Keep it short.
+hotwords = "MyGO!!!!! 迷子集会 出張版 羊宮妃那 高松燈 立石凛 千早愛音 青木陽菜 要楽奈 小日向美香 長崎そよ 林鼓子 椎名立希 燈ちゃん 愛音ちゃん 楽奈ちゃん そよりん りっきー ともりん おもしれー女"
+
+style = """
+Five voice actors of the band MyGO!!!!! host a radio show in front of an audience; parts are drama scenes in character. Casual, quick banter.
+Song titles: 「」 in ja, 《》 in zh, in the official kanji even when only the reading is heard.
+A sound-effect machine often plays おもしれー女 (有趣的女人) and はぁ? (哈？).
+The recogniser tends to invent ご視聴ありがとうございました, 朗読劇 バンドリ and strings of cast names.
+"""
+
+# Japanese (common misrecognitions) -> Traditional Chinese
+glossary = [
+  "羊宮妃那 (よみや) = 羊宮妃那, plays 高松燈. Nickname 羊ちゃん (洋/陽/よー/よっちゃん) = 小羊",
+  "立石凜 = 立石凜, plays 千早愛音. りんちゃん = 小凜",
+  "青木陽菜 = 青木陽菜, plays 要楽奈 = 要樂奈. ひなぴよ (ひなぴお, みなぺよ) = Hinapiyo",
+  "小日向美香 = 小日向美香, plays 長崎そよ = 長崎爽世",
+  "林鼓子 (林ココ, 林子子) = 林鼓子, plays 椎名立希. ココちゃん = 鼓子",
+  "燈ちゃん (ともりちゃん), ともりん = 小燈",
+  "愛音 (アノン), 愛音ちゃん = 愛音, 小愛音",
+  "楽奈 (ラーナ, ランナ, 朗奈, 朗読ちゃん) = 樂奈, 小樂奈; 野良猫 = 野貓",
+  "そよさん = 爽世同學; りっきー = Rikki; 立希 (たき, 滝, 瀧), 立希ちゃん = 立希, 小立希",
+  "迷子センター = 迷子中心; 迷子の迷子センター = 迷子的迷子中心; 出張版 = 出張版",
+  "こんまいご (こん迷子) = 午安迷子 in an afternoon show, 晚安迷子 in an evening show",
+  "ラジオという今 = 名為廣播的日常; 今のかけら = 日常的碎片; 迷い星の下書き = 迷途之星的草稿",
+  "おもしれー女グランプリ = 有趣的女人大獎賽; ジェスチャーゲーム = 比手畫腳遊戲; サンプラー = 取樣機",
+  "お呼び出しネーム = 暱稱; ふつおた = 普通信; プロデューサー/ピー = 製作人; 飛行船シアター = 飛行船劇場",
+  "Songs, by reading: まよいうた=迷星叫, なもなき=名無声(名無聲), シルエットダンス=影色舞, せんざいひょうめい(洗剤)=潜在表明(潛在表明), おといちえ=音一会(音一會)",
+  "のろし=無路矢, へきてんばんそう(壁天伴奏)=碧天伴走, ひとしずく(一雫, 一粒)=壱雫空(壹雫空), しおり=栞, たねび=焚音打, うたことば=詩超絆, めろでぃ=迷路日々(迷路日日)",
+  "はるひかげ=春日影, こきゅう(呼吸)=処救生(處救生), リフレイン=輪符雨, さすらい=砂寸奏, かいそう(回想, 海藻)=回層浮, パノラマ=端程山, こころ=孤壊牢(孤壞牢), あだゆめ=過惰幻",
+  "みすと=霧周途, スピード=歩拾道(步拾道), あげいん=明弦音, よかぜ(夜風)=夜隠染(夜隱染), いちじつせんしゅう(一日先週)=聿日箋秋, ぺーじ=残痕字(殘痕字), おうらい=往欄印, さいれんと=静降想(靜降想)",
+  "らいん=羅永線, すきま=素寄曲, さんでー=騒混出(騷混出), せぴあ=世点彩(世點彩), 歌いましょう鳴らしましょう = 齊聲歌唱 齊聲奏響",
+  "Albums: 迷跡波, みちのく(旅ここ)=跡暖空, ちへいせん=致並跡",
+]
